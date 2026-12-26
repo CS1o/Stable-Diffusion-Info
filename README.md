@@ -3,6 +3,8 @@ Stable Diffusion Knowledge Base (Setups, Basics, Guides and more)
 
 On this Site you'll find everything you need to know about Stable Diffusion Webui's and their usage!
 
+Every Guide is handwritten and tested by me if not stated otherwise.
+
 ## Guides: ##
 [Webui Installation Guides](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides)<br>
 [Lora Trainer Setup Guides](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides)<br>
